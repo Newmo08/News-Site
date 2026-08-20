@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balldrop News | Latest AFL & Sports Coverage</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo-container">
+        <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="44" stroke="#e63946" stroke-width="6" stroke-dasharray="8 4"/>
+          <circle cx="50" cy="50" r="32" stroke="#ffffff" stroke-width="2" opacity="0.4"/>
+          
+          <ellipse cx="50" cy="68" rx="20" ry="6" fill="#e63946" opacity="0.3"/>
+
+          <g transform="rotate(-25 50 45)">
+            <path d="M 22 45 C 22 25, 78 25, 78 45 C 78 65, 22 65, 22 45 Z" fill="#8B261D" stroke="#ffffff" stroke-width="2"/>
+            <path d="M 22 45 C 25 35, 30 35, 30 45 C 30 55, 25 55, 22 45 Z" fill="#ffffff"/>
+            <path d="M 78 45 C 75 35, 70 35, 70 45 C 70 55, 75 55, 78 45 Z" fill="#ffffff"/>
+            <line x1="36" y1="45" x2="64" y2="45" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="42" y1="41" x2="42" y2="49" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+            <line x1="50" y1="41" x2="50" y2="49" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+            <line x1="58" y1="41" x2="58" y2="49" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+          </g>
+        </svg>
+
+        <a href="index.html" class="site-title">Balldrop<span>.</span></a>
+      </div>
+
+      
+  </header>
+
+  <main>
+    <a id="hero-banner" class="hero-banner" aria-label="Open the featured article">
+      <div class="hero-content">
+        <span id="hero-badge" class="badge">Latest</span>
+        <h1 id="hero-title" class="hero-title">Trade rumours surge between rival clus</h1>
+        <p id="hero-snippet" class="hero-snippet">Tigers star eyeing off Eagles position after retirement</p>
+        <span id="hero-meta" class="card-meta"></span>
+      </div>
+      <div class="hero-image"></div>
+    </a>
+
+    <section>
+      <h2 id="section-title" class="section-title"></h2>
+      
+      <div id="articles-grid" class="articles-grid">
+        <a class="card" href="article1.html">
+          <div class="card-image" style="background-image: url('Harley.jpeg');"></div>
+          <div class="card-content">
+            <span class="card-category">Injury Update</span>
+            <h3 class="card-title">Star Midfielder Cleared for Finals Return</h3>
+            <p class="card-excerpt">Scans confirm no structural damage following Saturday's heavy collision late in the fourth quarter.</p>
+            <span class="card-meta">2 Hours Ago</span>
+          </div>
+        </a>
+
+        <a class="card" href="article2.html">
+          <div class="card-image" style="background-image: url('Merret.jpeg');"></div>
+          <div class="card-content">
+            <span class="card-category">Trade Whispers</span>
+            <h3 class="card-title">Blockbuster Trade Deal Inches Closer Before Deadline</h3>
+            <p class="card-excerpt">Multiple key draft picks are on the table as negotiations enter their final crucial stage.</p>
+            <span class="card-meta">4 Hours Ago</span>
+          </div>
+        </a>
+
+        <a class="card" href="article3.html">
+          <div class="card-image" style="background-image: url('Voss.jpeg');"></div>
+          <div class="card-content">
+            <span class="card-category">Tactics & Analysis</span>
+            <h3 class="card-title">How Pressure Football Transformed the Top Four</h3>
+            <p class="card-excerpt">A breakdown of the tactical shifts that reshaped the ladder contenders this season.</p>
+            <span class="card-meta">6 Hours Ago</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Balldrop News. All rights reserved.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="content.js"></script>
+</body>
+</html>
